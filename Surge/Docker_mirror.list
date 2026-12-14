@@ -1,0 +1,14 @@
+# 第三方容器镜像源（GHCR / GCR / Artifact Registry / Quay / K8s / MCR / ECR / ACR / GitLab / NVCR）
+DOMAIN-SUFFIX,ghcr.io
+DOMAIN,pkg-containers.githubusercontent.com
+DOMAIN-SUFFIX,gcr.io
+DOMAIN-SUFFIX,quay.io
+DOMAIN-SUFFIX,registry.k8s.io
+DOMAIN-SUFFIX,mcr.microsoft.com
+DOMAIN-SUFFIX,azurecr.io
+DOMAIN-SUFFIX,ecr.aws
+DOMAIN-SUFFIX,registry.gitlab.com
+DOMAIN-SUFFIX,nvcr.io
+DOMAIN-WILDCARD,*-docker.pkg.dev
+DOMAIN-WILDCARD,prod-registry-k8s-io-*.s3.*.amazonaws.com
+DOMAIN-WILDCARD,*.dkr.ecr.*.amazonaws.com
