@@ -1,4 +1,4 @@
-# 1) 官方 Docker Hub & 客户端下载（纯 Surge 原生语法，0 警告、0 提前 DNS 解析）
+# 1 官方 Docker Hub & 客户端下载（纯 Surge 原生语法，0 警告、0 提前 DNS 解析）
 DOMAIN-SUFFIX,docker.com,Docker
 DOMAIN-SUFFIX,docker.io,Docker
 DOMAIN-SUFFIX,dockerstatic.com,Docker 
@@ -11,9 +11,9 @@ DOMAIN,d36jcksde1wxzq.cloudfront.net,Docker
 DOMAIN,docker-pinata-support.s3.amazonaws.com,Docker
 DOMAIN-WILDCARD,docker-images-*.r2.cloudflarestorage.com,Docker
 
-# 2) 第三方容器镜像源（GHCR / GCR / Artifact Registry / Quay / K8s / MCR / AWS ECR / Azure ACR / GitLab / NVCR）
+# 2 第三方容器镜像源（GHCR / GCR / Artifact Registry / Quay / K8s / MCR / AWS ECR / Azure ACR / GitLab / NVCR）
 # 必须排在下方 githubusercontent.com 与第五阶段 Microsoft / download.conf 之前
-# OR,((DOMAIN-SUFFIX,ghcr.io), 
+# DOMAIN-SUFFIX,ghcr.io,容器镜像
 # DOMAIN,pkg-containers.githubusercontent.com,容器镜像
 # DOMAIN-SUFFIX,gcr.io,容器镜像
 # DOMAIN-SUFFIX,quay.io,容器镜像
